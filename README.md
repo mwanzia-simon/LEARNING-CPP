@@ -107,5 +107,3 @@ I want to understand how C++ works, strengthen my understanding of **Object-Orie
 > **Learning in public, one commit at a time.**
 
 ---
-
- If you find this repository useful, feel free to explore it.
