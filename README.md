@@ -8,6 +8,22 @@ I'm using this repository to document my journey as I learn **C++**, mainly focu
 
 The goal is to learn by writing code, experimenting with concepts, building small programs, and documenting my progress along the way.
 
+## Table of Contents
+
+- [C++ Learning Journey](#c-learning-journey)
+- [What I'm Learning](#what-im-learning)
+- [Repository Contents](#repository-contents)
+  - [Basics](#basics)
+  - [File Handling](#file-handling)
+  - [Group Work](#group-work)
+  - [Notes](#notes)
+  - [Object-Oriented Programming](#object-oriented-programming)
+  - [Projects](#projects)
+  - [Documentation and Images](#documentation-and-images)
+- [Tools](#tools)
+- [Progress](#progress)
+- [Goal](#goal)
+
 ##  What I'm Learning
 
 ### C++ Fundamentals
@@ -48,29 +64,124 @@ The goal is to learn by writing code, experimenting with concepts, building smal
 * Memory management
 * Data structures and algorithms
 
-##  Repository Structure
+## Repository Contents
 
 ```text
-cpp-learning/
-│
-├── basics/
-│   ├── variables/
-│   ├── conditionals/
-│   ├── loops/
-│   └── functions/
-│
-├── oop/
-│   ├── classes/
-│   ├── inheritance/
-│   ├── polymorphism/
-│   └── encapsulation/
-│
-├── projects/
-│
+Basics/
+├── Conditionals/
+│   ├── student_grades.cpp
+│   └── voting_age.cpp
+├── Functions/
+│   └── calculate_average.cpp
+├── HelloWorld/
+│   └── helloworld.cpp
+├── Loops/
+│   ├── do_while.cpp
+│   ├── for_loop.cpp
+│   └── while_loop.cpp
+└── Variables/
+    └── variables.cpp
+
+File Handling/
+├── 01-writing-to-file.cpp
+├── 02-reading -from-file.cpp
+├── 03-appending-ro-file.cpp
+├── 04-file-modes.cpp
+├── 05-file-existence.cpp
+├── 06-student-records.cpp
 └── README.md
+
+Group Work/
+├── group_work.cpp
+└── group_work.md
+
+Notes/
+├── Lesson 1_17th sept.docx
+├── SIC_2201_Lesson_2_Classes_Objects_Encapsulation.docx
+├── SIC_2201_Lesson_3_Constructors_Destructors_Friend_Functions.docx
+├── SIC_2201_Lesson_4_Inheritance_Composition.docx
+├── SIC_2201_Lesson_5_Polymorphism_Virtual_Functions_Binding.docx
+├── SIC_2201_Lesson_6_Function_and_Operator_Overloading.docx
+└── SIC_2201_Lesson_7_File_Handling_in_CPP.docx
+
+OOP/
+├── Assignment/
+│   ├── Question_01.cpp
+│   ├── Question_02.cpp
+│   ├── Question_03.cpp
+│   ├── assignment.txt
+│   ├── Lesson_03/Employee_Class.cpp
+│   └── Screenshots/ (Questions 01-03)
+├── Classes/ (bank, book, library, and student examples)
+├── Constructors/ (lesson, normal, and parameterized examples)
+├── Destructors/Student_Destructor.cpp
+├── Encapsulation/ (bank_account.cpp, student.cpp)
+├── Exercises/Lesson_03.cpp
+├── Friend Functions/Student_Friend_Function.cpp
+├── Inheritance/ (example_01.cpp, example_02.cpp, person_student.cpp)
+├── OOP Examples/ (example1.cpp-example4.cpp)
+└── Polymorphism/animal.cpp
+
+PROJECTS/
+├── ATM_Simulator/
+│   ├── atm_simulator.cpp
+│   └── atm_simulator_challenge.md
+├── Even_Or_Odd/even_or_odd.cpp
+└── Students_Management_System/
+    ├── student_management_system.cpp
+    └── student_management_challenge.md
+
+docs/
+├── file_handling_banner.jpg
+└── learning-cpp.jpg
+
+README.md
 ```
 
-The structure may change as I learn more and discover better ways to organize the repository.
+The `output/` subfolders contain compiled executables and are omitted from this source-focused overview.
+
+### Basics
+
+- [Conditionals](<Basics/Conditionals/>): [student_grades.cpp](<Basics/Conditionals/student_grades.cpp>), [voting_age.cpp](<Basics/Conditionals/voting_age.cpp>)
+- [Functions](<Basics/Functions/>): [calculate_average.cpp](<Basics/Functions/calculate_average.cpp>)
+- [HelloWorld](<Basics/HelloWorld/>): [helloworld.cpp](<Basics/HelloWorld/helloworld.cpp>)
+- [Loops](<Basics/Loops/>): [do_while.cpp](<Basics/Loops/do_while.cpp>), [for_loop.cpp](<Basics/Loops/for_loop.cpp>), [while_loop.cpp](<Basics/Loops/while_loop.cpp>)
+- [Variables](<Basics/Variables/>): [variables.cpp](<Basics/Variables/variables.cpp>)
+
+### File Handling
+
+- [File Handling folder](<File Handling/>): [01-writing-to-file.cpp](<File Handling/01-writing-to-file.cpp>), [02-reading -from-file.cpp](<File Handling/02-reading -from-file.cpp>), [03-appending-ro-file.cpp](<File Handling/03-appending-ro-file.cpp>), [04-file-modes.cpp](<File Handling/04-file-modes.cpp>), [05-file-existence.cpp](<File Handling/05-file-existence.cpp>), [06-student-records.cpp](<File Handling/06-student-records.cpp>), [README.md](<File Handling/README.md>)
+
+### Group Work
+
+- [Group Work folder](<Group Work/>): [group_work.cpp](<Group Work/group_work.cpp>), [group_work.md](<Group Work/group_work.md>)
+
+### Notes
+
+- [Notes folder](<Notes/>): [Lesson 1_17th sept.docx](<Notes/Lesson 1_17th sept.docx>), [lesson 2: Classes, Objects, and Encapsulation](<Notes/SIC_2201_Lesson_2_Classes_Objects_Encapsulation.docx>), [lesson 3: Constructors, Destructors, and Friend Functions](<Notes/SIC_2201_Lesson_3_Constructors_Destructors_Friend_Functions.docx>), [lesson 4: Inheritance and Composition](<Notes/SIC_2201_Lesson_4_Inheritance_Composition.docx>), [lesson 5: Polymorphism and Virtual Functions](<Notes/SIC_2201_Lesson_5_Polymorphism_Virtual_Functions_Binding.docx>), [lesson 6: Function and Operator Overloading](<Notes/SIC_2201_Lesson_6_Function_and_Operator_Overloading.docx>), [lesson 7: File Handling](<Notes/SIC_2201_Lesson_7_File_Handling_in_CPP.docx>)
+
+### Object-Oriented Programming
+
+- [Assignment](<OOP/Assignment/>): [Question_01.cpp](<OOP/Assignment/Question_01.cpp>), [Question_02.cpp](<OOP/Assignment/Question_02.cpp>), [Question_03.cpp](<OOP/Assignment/Question_03.cpp>), [assignment.txt](<OOP/Assignment/assignment.txt>), [Employee_Class.cpp](<OOP/Assignment/Lesson_03/Employee_Class.cpp>), and [screenshots](<OOP/Assignment/Screenshots/>)
+- [Classes](<OOP/Classes/>): [banks_class.cpp](<OOP/Classes/banks_class.cpp>), [book_class.cpp](<OOP/Classes/book_class.cpp>), [book_static_member.cpp](<OOP/Classes/book_static_member.cpp>), [library_book_class.cpp](<OOP/Classes/library_book_class.cpp>), [Simon_Makau.cpp](<OOP/Classes/Simon_Makau.cpp>), [students_class.cpp](<OOP/Classes/students_class.cpp>)
+- [Constructors](<OOP/Constructors/>): [Lesson_Example.cpp](<OOP/Constructors/Lesson_Example.cpp>), [Normal_Constructor.cpp](<OOP/Constructors/Normal_Constructor.cpp>), [Parameterized_Constructor.cpp](<OOP/Constructors/Parameterized_Constructor.cpp>)
+- [Destructors](<OOP/Destructors/>): [Student_Destructor.cpp](<OOP/Destructors/Student_Destructor.cpp>)
+- [Encapsulation](<OOP/Encapsulation/>): [bank_account.cpp](<OOP/Encapsulation/bank_account.cpp>), [student.cpp](<OOP/Encapsulation/student.cpp>)
+- [Exercises](<OOP/Exercises/>): [Lesson_03.cpp](<OOP/Exercises/Lesson_03.cpp>)
+- [Friend Functions](<OOP/Friend Functions/>): [Student_Friend_Function.cpp](<OOP/Friend Functions/Student_Friend_Function.cpp>)
+- [Inheritance](<OOP/Inheritance/>): [example_01.cpp](<OOP/Inheritance/example_01.cpp>), [example_02.cpp](<OOP/Inheritance/example_02.cpp>), [person_student.cpp](<OOP/Inheritance/person_student.cpp>)
+- [OOP Examples](<OOP/OOP Examples/>): [example1.cpp](<OOP/OOP Examples/example1.cpp>), [example2.cpp](<OOP/OOP Examples/example2.cpp>), [example3.cpp](<OOP/OOP Examples/example3.cpp>), [example4.cpp](<OOP/OOP Examples/example4.cpp>)
+- [Polymorphism](<OOP/Polymorphism/>): [animal.cpp](<OOP/Polymorphism/animal.cpp>)
+
+### Projects
+
+- [ATM Simulator](<PROJECTS/ATM_Simulator/>): [atm_simulator.cpp](<PROJECTS/ATM_Simulator/atm_simulator.cpp>), [challenge](<PROJECTS/ATM_Simulator/atm_simulator_challenge.md>)
+- [Even or Odd](<PROJECTS/Even_Or_Odd/>): [even_or_odd.cpp](<PROJECTS/Even_Or_Odd/even_or_odd.cpp>)
+- [Students Management System](<PROJECTS/Students_Management_System/>): [student_management_system.cpp](<PROJECTS/Students_Management_System/student_management_system.cpp>), [challenge](<PROJECTS/Students_Management_System/student_management_challenge.md>)
+
+### Documentation and Images
+
+- [docs folder](<docs/>): [learning-cpp.jpg](<docs/learning-cpp.jpg>), [file_handling_banner.jpg](<docs/file_handling_banner.jpg>)
 
 ##  Tools
 
