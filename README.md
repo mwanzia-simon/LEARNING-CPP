@@ -105,5 +105,3 @@ The main goal isn't just to learn the syntax of C++.
 I want to understand how C++ works, strengthen my understanding of **Object-Oriented Programming**, improve my problem-solving skills, and eventually use C++ to build meaningful projects.
 
 > **Learning in public, one commit at a time.**
-
----
