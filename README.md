@@ -11,6 +11,7 @@ The goal is to learn by writing code, experimenting with concepts, building smal
 ## Table of Contents
 
 - [C++ Learning Journey](#c-learning-journey)
+- [Getting Started](#getting-started)
 - [What I'm Learning](#what-im-learning)
 - [Repository Contents](#repository-contents)
   - [Basics](#basics)
@@ -20,9 +21,29 @@ The goal is to learn by writing code, experimenting with concepts, building smal
   - [Object-Oriented Programming](#object-oriented-programming)
   - [Projects](#projects)
   - [Documentation and Images](#documentation-and-images)
+- [Project Highlights](#project-highlights)
+- [Repository Notes](#repository-notes)
 - [Tools](#tools)
 - [Progress](#progress)
 - [Goal](#goal)
+
+## Getting Started
+
+### Requirements
+
+- A C++ compiler. The examples use `g++`, as listed in the tools below.
+- This repository does not currently specify a required compiler version or C++ language standard.
+
+### Compile and Run
+
+The examples are standalone programs. From the repository root, compile one source file at a time:
+
+```powershell
+g++ "Basics/HelloWorld/helloworld.cpp" -o "$env:TEMP\cpp-learning-helloworld.exe"
+& "$env:TEMP\cpp-learning-helloworld.exe"
+```
+
+Replace the source path and executable name to build another example. The command above places the executable in your Windows temporary folder rather than adding a new build file to the repository.
 
 ##  What I'm Learning
 
@@ -183,6 +204,19 @@ The `output/` subfolders contain compiled executables and are omitted from this 
 
 - [docs folder](<docs/>): [learning-cpp.jpg](<docs/learning-cpp.jpg>), [file_handling_banner.jpg](<docs/file_handling_banner.jpg>)
 
+## Project Highlights
+
+- **ATM Simulator:** A menu-driven program to check a balance, deposit money, and withdraw money. See the [source](<PROJECTS/ATM_Simulator/atm_simulator.cpp>) and [challenge](<PROJECTS/ATM_Simulator/atm_simulator_challenge.md>).
+- **Students Management System:** Register one student, view their details, and calculate a grade. See the [source](<PROJECTS/Students_Management_System/student_management_system.cpp>) and [challenge](<PROJECTS/Students_Management_System/student_management_challenge.md>).
+- **Even or Odd:** A small program for practicing conditionals; see [even_or_odd.cpp](<PROJECTS/Even_Or_Odd/even_or_odd.cpp>).
+- **File handling:** A sequence of examples for writing, reading, appending, file modes, checking file existence, and working with student records. See the [File Handling README](<File Handling/README.md>).
+
+## Repository Notes
+
+- Each example is a standalone `.cpp` file; compile one at a time rather than trying to build the entire repository as one program.
+- The `output/` folders contain compiled executables. The source of each example is its `.cpp` file; rebuild it after making source changes.
+- The `Notes/` folder contains lesson notes in DOCX format, while the project challenge files describe requirements and optional extensions.
+
 ##  Tools
 
 * **Language:** C++
@@ -196,15 +230,20 @@ This repository is a work in progress.
 
 I'm documenting the journey from the basics of C++ to more advanced concepts and eventually building projects with what I learn.
 
+Use this checklist to track your understanding, not just whether an example file exists in the repository.
+
 * [ ] C++ fundamentals
 * [ ] Functions
 * [ ] Arrays and strings
 * [ ] Pointers and references
 * [ ] Classes and objects
+* [ ] Constructors and destructors
 * [ ] Encapsulation
+* [ ] Friend functions
 * [ ] Inheritance
 * [ ] Polymorphism
 * [ ] Abstraction
+* [ ] File handling
 * [ ] STL
 * [ ] Data structures
 * [ ] C++ projects
